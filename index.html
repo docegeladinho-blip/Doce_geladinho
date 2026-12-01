@@ -271,48 +271,6 @@ dialog h2{font-family:'Yellowtail','Brush Script MT',cursive;font-weight:400;fon
 .itens li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--rosa);font-weight:600}
 .resumo{display:flex;justify-content:space-between;font-weight:800;font-size:1.2rem;margin:6px 0}
 .resumo-leve{font-weight:600;font-size:1rem}
-.resumo[hidden]{display:none}
-.preco .de{font-size:1.1rem;font-weight:600;opacity:.75}
-.promo{background:#4B2318;color:#fff;padding:14px 0}
-.promo .miolo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
-.promo-titulo{margin:0;font-family:'Yellowtail','Brush Script MT',cursive;font-size:2rem;line-height:1;color:#FCE4EA}
-.promo-titulo span{font-family:'Baloo 2',system-ui,sans-serif;font-weight:800;font-size:1rem;background:#D23A70;color:#fff;border-radius:999px;padding:3px 12px;margin-left:6px;vertical-align:middle}
-.promo-lista{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.98rem}
-.promo-lista li::before{content:"♥";color:#F28AB2;margin-right:6px}
-.promo-lista strong{color:#FFD3E3}
-
-/* abertura animada da promoção */
-.abertura{position:fixed;inset:0;z-index:100;background:#FCE4EA;display:grid;place-items:center;padding:24px;text-align:center;color:#4B2318;overflow:hidden}
-.abertura[hidden]{display:none}
-.abertura .coracoes{position:absolute;top:0;left:0;right:0;height:44px;background:#D23A70}
-.abertura .caixa{max-width:420px;width:100%}
-.abertura .marca-mini{font-family:'Yellowtail','Brush Script MT',cursive;font-size:2.4rem;line-height:1;margin:0}
-.abertura h2{font-family:'Yellowtail','Brush Script MT',cursive;font-weight:400;font-size:clamp(4rem,19vw,6.5rem);line-height:.85;color:#A8255A;margin:10px 0 0;transform:rotate(-4deg)}
-.abertura .data{display:inline-block;margin-top:18px;background:#D23A70;color:#fff;font-weight:800;font-size:1.8rem;padding:2px 26px;border-radius:999px;box-shadow:0 6px 0 #A8255A}
-.abertura .selo{width:200px;height:200px;margin:26px auto 0;position:relative;display:grid;place-items:center}
-.abertura .selo svg{position:absolute;inset:0}
-.abertura .selo div{position:relative;line-height:1}
-.abertura .selo s{display:block;font-size:1rem;font-weight:600;opacity:.75}
-.abertura .selo b{display:block;font-size:2.5rem;font-weight:800;letter-spacing:-.02em;white-space:nowrap;color:#4B2318}
-.abertura .selo small{font-size:1rem;font-weight:700}
-.abertura .gratis{margin:22px 0 0;font-size:1.3rem;font-weight:800}
-.abertura .gratis strong{color:#A8255A}
-.abertura .ir{margin-top:24px;width:100%}
-.abertura .x{position:absolute;top:56px;right:14px;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:#4B2318;font-size:1.8rem;line-height:1;cursor:pointer;box-shadow:0 4px 12px -4px rgba(0,0,0,.3)}
-.abertura .barrinha{position:absolute;left:0;bottom:0;height:5px;background:#D23A70;width:0}
-.abertura.anima .marca-mini{animation:sobe .6s ease-out both}
-.abertura.anima h2{animation:entra .8s cubic-bezier(.2,1.4,.4,1) .2s both}
-.abertura.anima .data{animation:pula .6s cubic-bezier(.3,1.8,.5,1) .9s both}
-.abertura.anima .selo{animation:gira .9s cubic-bezier(.2,1.3,.4,1) 1.3s both}
-.abertura.anima .gratis{animation:sobe .6s ease-out 2s both}
-.abertura.anima .ir{animation:sobe .6s ease-out 2.4s both}
-.abertura.anima .barrinha{animation:enche 7s linear forwards}
-@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@keyframes entra{from{opacity:0;transform:rotate(-14deg) scale(.4)}to{opacity:1;transform:rotate(-4deg) scale(1)}}
-@keyframes pula{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
-@keyframes gira{from{opacity:0;transform:rotate(-200deg) scale(.2)}to{opacity:1;transform:rotate(6deg) scale(1)}}
-@keyframes enche{to{width:100%}}
-@media (prefers-reduced-motion:reduce){.abertura.anima *{animation:none!important}}
 .aviso{font-weight:700;color:var(--framboesa-escura);margin-bottom:14px;font-size:.98rem}
 .aviso.ok{color:var(--verde-wa)}
 label{display:block;font-weight:700;margin:12px 0 6px}
@@ -350,25 +308,12 @@ dialog .botao{width:100%;margin-top:20px}
 
 <div class="faixa" aria-hidden="true"></div>
 
-<section class="promo" aria-label="Promoção Domingo Maluco">
-  <div class="miolo">
-    <p class="promo-titulo">Domingo Maluco <span>29/11</span></p>
-    <ul class="promo-lista">
-      <li><strong>R$ 6,80</strong> cada (era R$ 7,50)</li>
-      <li>Entrega <strong>grátis</strong> a partir de 5</li>
-      <li>10 ou mais: <strong>mais 5% off</strong></li>
-      <li>Entregas a partir das 10h</li>
-      <li>Indique amigos e ganhe geladinho</li>
-    </ul>
-  </div>
-</section>
-
 <header class="topo">
   <div class="miolo">
     <div>
       <h1><span class="marca">D'ôce</span><span class="submarca">Geladinho Gourmet</span></h1>
       <p class="chamada">Geladinho cremoso, feito à mão e embalado um a um. Monte seu pedido aqui e mande direto no WhatsApp.</p>
-      <p class="preco"><s class="de">R$ 7,50</s> <strong>R$ 6,80</strong> cada sabor no Domingo Maluco</p>
+      <p class="preco"><strong>R$ 7,50</strong> cada sabor</p>
       <div class="acoes">
         <a class="botao botao-principal" href="#cardapio">Montar meu pedido</a>
         <a class="botao botao-wa" href="https://wa.me/5577998689471?text=Oi!%20Quero%20pedir%20geladinho%20%F0%9F%98%8B" target="_blank" rel="noopener">
@@ -391,8 +336,7 @@ dialog .botao{width:100%;margin-top:20px}
         <h2 class="titulo" id="t-cardapio">Escolha seus sabores</h2>
         <ul class="regras">
           <li>Pedido mínimo: 5 unidades</li>
-          <li>Entrega grátis a partir de 5 unidades</li>
-          <li>10 ou mais: mais 5% de desconto</li>
+          <li>Frete R$ 15,00 · grátis a partir de 20 unidades</li>
         </ul>
       </div>
       <div class="sabores">
@@ -517,7 +461,6 @@ dialog .botao{width:100%;margin-top:20px}
   <h2 id="t-revisao">Seu pedido</h2>
   <ul class="itens" id="itens"></ul>
   <div class="resumo resumo-leve"><span id="resumoQtd"></span><span id="resumoValor"></span></div>
-  <div class="resumo resumo-leve" id="linhaDesconto"><span>Desconto (5%)</span><span id="resumoDesconto"></span></div>
   <div class="resumo resumo-leve"><span>Frete</span><span id="resumoFrete"></span></div>
   <div class="resumo"><span>Total</span><span id="resumoTotal"></span></div>
   <p class="aviso" id="aviso"></p>
@@ -533,7 +476,7 @@ dialog .botao{width:100%;margin-top:20px}
 
 <script>
 (function(){
-  var PRECO = 6.8, MINIMO = 5, FRETE = 0, FRETE_GRATIS = 5, DESCONTO_A_PARTIR = 10;
+  var PRECO = 7.5, MINIMO = 5, FRETE = 15, FRETE_GRATIS = 20;
   var NUMERO = '5577998689471';
   var qtd = {};
   var cards = document.querySelectorAll('.sabor');
@@ -546,13 +489,10 @@ dialog .botao{width:100%;margin-top:20px}
 
   function frete(t){ return t >= FRETE_GRATIS ? 0 : FRETE; }
 
-  function desconto(t){ return t >= DESCONTO_A_PARTIR ? Math.round(t * PRECO * 5) / 100 : 0; }
-  function totalFinal(t){ return t * PRECO - desconto(t) + frete(t); }
-
   function dica(t){
     if (t < MINIMO) return 'Faltam ' + (MINIMO - t) + ' para o pedido mínimo';
-    if (t < DESCONTO_A_PARTIR) return 'Entrega grátis · faltam ' + (DESCONTO_A_PARTIR - t) + ' para mais 5% de desconto';
-    return 'Entrega grátis e 5% de desconto garantidos';
+    if (t < FRETE_GRATIS) return 'Frete ' + reais(FRETE) + ' · faltam ' + (FRETE_GRATIS - t) + ' para o frete grátis';
+    return 'Frete grátis garantido';
   }
 
   function atualizar(){
@@ -564,7 +504,7 @@ dialog .botao{width:100%;margin-top:20px}
       c.classList.toggle('escolhido', n > 0);
     });
     document.getElementById('barraTotal').textContent =
-      t + (t === 1 ? ' geladinho, ' : ' geladinhos, ') + reais(totalFinal(t));
+      t + (t === 1 ? ' geladinho, ' : ' geladinhos, ') + reais(t * PRECO);
     document.getElementById('barraDica').textContent = dica(t);
     barra.classList.toggle('visivel', t > 0);
     waFlutuante.classList.toggle('escondido', t > 0);
@@ -586,9 +526,7 @@ dialog .botao{width:100%;margin-top:20px}
     document.getElementById('resumoQtd').textContent = t + ' unidades';
     document.getElementById('resumoValor').textContent = reais(t * PRECO);
     document.getElementById('resumoFrete').textContent = frete(t) ? reais(frete(t)) : 'grátis';
-    document.getElementById('resumoDesconto').textContent = '- ' + reais(desconto(t));
-    document.getElementById('linhaDesconto').hidden = !desconto(t);
-    document.getElementById('resumoTotal').textContent = reais(totalFinal(t));
+    document.getElementById('resumoTotal').textContent = reais(t * PRECO + frete(t));
     var aviso = document.getElementById('aviso');
     aviso.textContent = t < MINIMO ? 'Faltam ' + (MINIMO - t) + ' para o pedido mínimo de ' + MINIMO + ' unidades.' : dica(t) + '.';
     aviso.classList.toggle('ok', t >= MINIMO);
@@ -598,7 +536,7 @@ dialog .botao{width:100%;margin-top:20px}
   }
 
   function linkWhatsApp(){
-    var linhas = ['Oi! Quero fazer um pedido do Domingo Maluco (29/11) 😋', ''];
+    var linhas = ['Oi! Quero fazer um pedido de geladinho 😋', ''];
     cards.forEach(function(c){
       var n = qtd[c.dataset.id] || 0;
       if (n) linhas.push(n + 'x ' + c.dataset.nome);
@@ -606,8 +544,7 @@ dialog .botao{width:100%;margin-top:20px}
     var t = total();
     linhas.push('', t + ' unidades: ' + reais(t * PRECO));
     linhas.push('Frete: ' + (frete(t) ? reais(frete(t)) : 'grátis'));
-    if (desconto(t)) linhas.push('Desconto de 5%: - ' + reais(desconto(t)));
-    linhas.push('Total: ' + reais(totalFinal(t)));
+    linhas.push('Total: ' + reais(t * PRECO + frete(t)));
     linhas.push('Entrega em: ' + document.getElementById('cidade').value);
     var nome = document.getElementById('nome').value.trim();
     if (nome) linhas.push('Nome: ' + nome);
@@ -628,42 +565,6 @@ dialog .botao{width:100%;margin-top:20px}
   });
 
   atualizar();
-})();
-</script>
-<div class="abertura" id="abertura" role="dialog" aria-modal="true" aria-label="Promoção Domingo Maluco" hidden>
-  <div class="coracoes" aria-hidden="true"></div>
-  <button class="x" type="button" id="fecharAbertura" aria-label="Fechar e ver o site">×</button>
-  <div class="caixa">
-    <p class="marca-mini">D'ôce</p>
-    <h2>Domingo<br>Maluco</h2>
-    <span class="data">29/11</span>
-    <div class="selo">
-      <svg viewBox="0 0 200 200" aria-hidden="true"><path d="M200.0,100.0 L198.9,103.2 L195.8,106.3 L191.6,109.0 L187.2,111.5 L183.9,113.9 L182.4,116.4 L182.8,119.3 L185.0,122.8 L188.0,126.7 L190.9,130.9 L192.6,134.8 L192.4,138.3 L190.1,140.8 L186.1,142.5 L181.1,143.4 L176.2,144.0 L172.2,144.9 L169.8,146.7 L169.2,149.6 L169.8,153.6 L171.1,158.4 L172.2,163.3 L172.2,167.6 L170.7,170.7 L167.6,172.2 L163.3,172.2 L158.4,171.1 L153.6,169.8 L149.6,169.2 L146.7,169.8 L144.9,172.2 L144.0,176.2 L143.4,181.1 L142.5,186.1 L140.8,190.1 L138.3,192.4 L134.8,192.6 L130.9,190.9 L126.7,188.0 L122.8,185.0 L119.3,182.8 L116.4,182.4 L113.9,183.9 L111.5,187.2 L109.0,191.6 L106.3,195.8 L103.2,198.9 L100.0,200.0 L96.8,198.9 L93.7,195.8 L91.0,191.6 L88.5,187.2 L86.1,183.9 L83.6,182.4 L80.7,182.8 L77.2,185.0 L73.3,188.0 L69.1,190.9 L65.2,192.6 L61.7,192.4 L59.2,190.1 L57.5,186.1 L56.6,181.1 L56.0,176.2 L55.1,172.2 L53.3,169.8 L50.4,169.2 L46.4,169.8 L41.6,171.1 L36.7,172.2 L32.4,172.2 L29.3,170.7 L27.8,167.6 L27.8,163.3 L28.9,158.4 L30.2,153.6 L30.8,149.6 L30.2,146.7 L27.8,144.9 L23.8,144.0 L18.9,143.4 L13.9,142.5 L9.9,140.8 L7.6,138.3 L7.4,134.8 L9.1,130.9 L12.0,126.7 L15.0,122.8 L17.2,119.3 L17.6,116.4 L16.1,113.9 L12.8,111.5 L8.4,109.0 L4.2,106.3 L1.1,103.2 L0.0,100.0 L1.1,96.8 L4.2,93.7 L8.4,91.0 L12.8,88.5 L16.1,86.1 L17.6,83.6 L17.2,80.7 L15.0,77.2 L12.0,73.3 L9.1,69.1 L7.4,65.2 L7.6,61.7 L9.9,59.2 L13.9,57.5 L18.9,56.6 L23.8,56.0 L27.8,55.1 L30.2,53.3 L30.8,50.4 L30.2,46.4 L28.9,41.6 L27.8,36.7 L27.8,32.4 L29.3,29.3 L32.4,27.8 L36.7,27.8 L41.6,28.9 L46.4,30.2 L50.4,30.8 L53.3,30.2 L55.1,27.8 L56.0,23.8 L56.6,18.9 L57.5,13.9 L59.2,9.9 L61.7,7.6 L65.2,7.4 L69.1,9.1 L73.3,12.0 L77.2,15.0 L80.7,17.2 L83.6,17.6 L86.1,16.1 L88.5,12.8 L91.0,8.4 L93.7,4.2 L96.8,1.1 L100.0,0.0 L103.2,1.1 L106.3,4.2 L109.0,8.4 L111.5,12.8 L113.9,16.1 L116.4,17.6 L119.3,17.2 L122.8,15.0 L126.7,12.0 L130.9,9.1 L134.8,7.4 L138.3,7.6 L140.8,9.9 L142.5,13.9 L143.4,18.9 L144.0,23.8 L144.9,27.8 L146.7,30.2 L149.6,30.8 L153.6,30.2 L158.4,28.9 L163.3,27.8 L167.6,27.8 L170.7,29.3 L172.2,32.4 L172.2,36.7 L171.1,41.6 L169.8,46.4 L169.2,50.4 L169.8,53.3 L172.2,55.1 L176.2,56.0 L181.1,56.6 L186.1,57.5 L190.1,59.2 L192.4,61.7 L192.6,65.2 L190.9,69.1 L188.0,73.3 L185.0,77.2 L182.8,80.7 L182.4,83.6 L183.9,86.1 L187.2,88.5 L191.6,91.0 L195.8,93.7 L198.9,96.8Z" fill="#DCD0F8"></path><circle cx="100" cy="100" r="74" fill="none" stroke="#7A5BC7" stroke-width="2" stroke-dasharray="6 6"></circle></svg>
-      <div><s>de R$ 7,50</s><b>R$ 6,80</b><small>cada</small></div>
-    </div>
-    <p class="gratis">Entrega de <s>R$ 15</s> por <strong>R$ 0</strong><br>a partir de 5 geladinhos</p>
-    <a class="botao botao-principal ir" href="#cardapio" id="irPromo">Quero aproveitar</a>
-  </div>
-  <div class="barrinha" aria-hidden="true"></div>
-</div>
-<script>
-(function(){
-  var ab = document.getElementById('abertura');
-  var visto = false;
-  try { visto = sessionStorage.getItem('promoVista') === '1'; } catch(e) {}
-  if (visto) return;
-  function fecha(){
-    ab.hidden = true; document.body.style.overflow = '';
-    try { sessionStorage.setItem('promoVista','1'); } catch(e) {}
-  }
-  ab.hidden = false; document.body.style.overflow = 'hidden';
-  requestAnimationFrame(function(){ ab.classList.add('anima'); });
-  document.getElementById('fecharAbertura').addEventListener('click', fecha);
-  document.getElementById('irPromo').addEventListener('click', fecha);
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !ab.hidden) fecha(); });
-  var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!quieto) setTimeout(function(){ if (!ab.hidden) fecha(); }, 7000);
-  document.getElementById('fecharAbertura').focus();
 })();
 </script>
 </body>
